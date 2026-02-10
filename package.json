@@ -1,0 +1,40 @@
+{
+  "name": "cordova-plugin-adservices",
+  "version": "1.0.0",
+  "description": "Cordova plugin for Apple AdServices attribution (keyword-level Apple Search Ads data)",
+  "cordova": {
+    "id": "cordova-plugin-adservices",
+    "platforms": [
+      "ios"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jayseb11/cordova-plugin-adservices.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jayseb11/cordova-plugin-adservices/issues"
+  },
+  "homepage": "https://github.com/jayseb11/cordova-plugin-adservices#readme",
+  "keywords": [
+    "cordova",
+    "adservices",
+    "attribution",
+    "apple",
+    "search",
+    "ads",
+    "keyword",
+    "ios",
+    "ecosystem:cordova",
+    "cordova-ios"
+  ],
+  "author": "Justin Sebastian <support@365gratitudejournal.com>",
+  "license": "MIT",
+  "engines": {
+    "cordovaDependencies": {
+      "1.0.0": {
+        "cordova-ios": ">=6.0.0"
+      }
+    }
+  }
+}

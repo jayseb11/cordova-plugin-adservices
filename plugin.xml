@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin id="cordova-plugin-adservices" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0" xmlns:android="http://schemas.android.com/apk/res/android">
+    <name>AdServices Plugin</name>
+    <description>Cordova plugin for Apple AdServices attribution (keyword-level Apple Search Ads data)</description>
+    <license>MIT</license>
+    <keywords>cordova,adservices,attribution,apple,search,ads,keyword,ios</keywords>
+
+    <js-module name="AdServices" src="www/AdServices.js">
+        <clobbers target="AdServices" />
+    </js-module>
+
+    <platform name="ios">
+        <preference name="SwiftVersion" default="5.0" />
+
+        <config-file parent="/*" target="config.xml">
+            <feature name="AdServicesPlugin">
+                <param name="ios-package" value="AdServicesPlugin" />
+            </feature>
+        </config-file>
+
+        <source-file src="src/ios/AdServicesPlugin.swift" />
+
+        <framework src="AdServices.framework" weak="true" />
+    </platform>
+</plugin>
